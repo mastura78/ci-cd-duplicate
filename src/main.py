@@ -1,5 +1,5 @@
 import pandas as pd
-def load_and_process_data(filepath="/content/sample_data/dataset.csv", output_path="/content/sample_data/processed_dataset.csv"):
+def load_and_process_data(filepath="data/dataset.csv", output_path="data/processed_dataset.csv"):
   """
   Loads the dataset, removes duplicate rows, and saves the processed dataset.
   """
